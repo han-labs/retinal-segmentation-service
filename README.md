@@ -76,12 +76,6 @@ uvicorn main:app --reload
 ```
 The application will be running at `http://127.0.0.1:8000`.
 
-### Author
-
-* **Huynh Gia Han**
-    * GitHub: [@han-labs](https://github.com/han-labs)
-    * LinkedIn: [linkedin-huynh-gia-han](www.linkedin.com/in/huynh-gia-han)
-
 ### License
 
 This project is licensed under the MIT License - see the `LICENSE` file for details.
